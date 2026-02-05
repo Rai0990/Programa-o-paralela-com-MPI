@@ -1,0 +1,9 @@
+Compilação do código sequêncial: gcc cpu.c -o cpu_seq
+
+Compilação do código paralelo: mpicc mpi.c -o mpi_par -lm
+
+Comando de execução
+
+sequêncial: ./cpu_seq
+
+paralelo: mpirun -np n ./mpi_par //onde n é a quantidade de processos que serão disparados
